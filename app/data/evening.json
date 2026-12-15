@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-14",
+  "washers": ["W1"],
+  "dryers": ["D1"],
+  "closures": [],
+  "fixed": [],
+  "requests": [
+    {
+      "id": "A",
+      "earliest": "18:00",
+      "preferred": "18:00",
+      "latest": "19:20"
+    },
+    {
+      "id": "B",
+      "earliest": "18:00",
+      "preferred": "18:00",
+      "latest": "18:00"
+    }
+  ]
+}
