@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="sWlowglm4G1xx3QS9BvI">
+    <mxGraphModel dx="1875" dy="1190" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sFpViE_olSBJ7EEqzpsP-23" edge="1" parent="1" source="sFpViE_olSBJ7EEqzpsP-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="sFpViE_olSBJ7EEqzpsP-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sFpViE_olSBJ7EEqzpsP-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontSize=14;" value="Начало" vertex="1">
+          <mxGeometry height="97" width="213" x="222.5" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="sFpViE_olSBJ7EEqzpsP-4" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontSize=14;" value="Конец" vertex="1">
+          <mxGeometry height="76" width="188" x="235.01" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="sFpViE_olSBJ7EEqzpsP-24" edge="1" parent="1" source="sFpViE_olSBJ7EEqzpsP-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DHxSYp8z_j9JtC3Zw8QL-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="329" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sFpViE_olSBJ7EEqzpsP-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=14;" value="Корректная задача Problem" vertex="1">
+          <mxGeometry height="85" width="230" x="214" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-8" edge="1" parent="1" source="DHxSYp8z_j9JtC3Zw8QL-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DHxSYp8z_j9JtC3Zw8QL-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-1" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="π ← исходный порядок заявок&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="201" x="228.5" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-4" edge="1" parent="1" source="DHxSYp8z_j9JtC3Zw8QL-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DHxSYp8z_j9JtC3Zw8QL-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=14;" value="&#xa;Построить расписание Decoder (рисунок 3)&#xa;&#xa;" vertex="1">
+          <mxGeometry height="71" width="267" x="195.5" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-6" edge="1" parent="1" source="DHxSYp8z_j9JtC3Zw8QL-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="DHxSYp8z_j9JtC3Zw8QL-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&#xa;Вычислить N, D и F; записать показатели&#xa;&#xa;" vertex="1">
+          <mxGeometry height="71" width="282.75" x="187.63" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-7" edge="1" parent="1" source="DHxSYp8z_j9JtC3Zw8QL-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="sFpViE_olSBJ7EEqzpsP-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DHxSYp8z_j9JtC3Zw8QL-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontSize=14;" value="План, список ожидания, показатели, журнал&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="71" width="292.25" x="181.75" y="795" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
