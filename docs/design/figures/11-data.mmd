@@ -1,0 +1,28 @@
+erDiagram
+    direction TB
+    scenario ||..o{ run : "объединяет расчёты"
+    scenario ||--o{ submission : "принимает заявки из формы"
+
+    scenario {
+        INTEGER id PK
+        TEXT title
+        INTEGER revision
+        TEXT student_key UK
+        TEXT snapshot "JSON"
+    }
+
+    run {
+        INTEGER id PK
+        INTEGER scenario_id FK
+        INTEGER revision
+        TEXT input "JSON"
+        TEXT result "JSON"
+        INTEGER applied_revision "NULL до подтверждения"
+        TEXT created
+    }
+
+    submission {
+        INTEGER scenario_id PK, FK
+        TEXT request_id PK
+        TEXT content "JSON"
+    }

@@ -1,0 +1,43 @@
+classDiagram
+    direction TB
+    class Optimizer {
+        +solve(problem, params)
+    }
+    class Greedy {
+        +solve(problem, params)
+    }
+    class Annealing {
+        +solve(problem, params)
+    }
+    class Decoder {
+        +decode(order)
+    }
+    class Problem {
+        +str date
+        +int opens
+        +int closes
+        +tuple washers
+        +tuple dryers
+        +dict busy
+    }
+    class Request {
+        +str id
+        +int earliest
+        +int preferred
+        +int latest
+    }
+    class Assignment {
+        +str request
+        +int start
+        +str washer
+        +str dryer
+    }
+
+    Optimizer <|-- Greedy
+    Optimizer <|-- Annealing
+    Greedy ..> Decoder : использует
+    Annealing ..> Decoder : использует
+    Decoder --> "1" Problem : p
+    Decoder ..> Assignment : создаёт
+    Problem --> "0..100" Request : requests
+    Assignment "0..1" --> "1" Request : в одном плане

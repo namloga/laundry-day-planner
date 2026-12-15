@@ -1,0 +1,12 @@
+@startdot
+digraph Packages {
+    graph [nodesep=0.7, ranksep=0.8, pad=0.15];
+    node [shape=tab, fontname="Arial", fontsize=15, margin="0.22,0.12"];
+    edge [style=dashed, arrowhead=vee, fontname="Arial", fontsize=11];
+
+    { rank=same; tests; experiments; }
+    tests -> experiments [label="использует exhaustive()"];
+    tests -> app [label="проверяет расчёт\nи HTTP API"];
+    experiments -> app [label="запускает методы\nоптимизации"];
+}
+@enddot

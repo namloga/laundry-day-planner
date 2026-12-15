@@ -1,0 +1,13 @@
+stateDiagram-v2
+    direction TB
+    state Check <<choice>>
+    state "На проверке" as Review
+    state "Подтверждён" as Applied
+    state "Устарел" as Stale
+
+    [*] --> Check
+    Check --> Review : [версии совпадают]
+    Check --> Stale : [версии различаются]
+    Review --> Applied : Подтвердить [есть назначения]
+    Review --> Stale : Версия изменилась до подтверждения
+    Applied --> Applied : Повторный запрос подтверждения
