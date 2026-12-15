@@ -1,0 +1,36 @@
+{
+  "assignments": [
+    {
+      "request": "B",
+      "start": 1080,
+      "washer": "W1",
+      "dryer": "D1"
+    },
+    {
+      "request": "A",
+      "start": 1160,
+      "washer": "W1",
+      "dryer": "D1"
+    }
+  ],
+  "waiting": {},
+  "N": 2,
+  "D": 80,
+  "F": 80,
+  "iterations": 300,
+  "elapsed": 0.0045529999770224094,
+  "log": [
+    {
+      "iteration": 0,
+      "N": 1,
+      "D": 0,
+      "F": 1681
+    },
+    {
+      "iteration": 1,
+      "N": 2,
+      "D": 80,
+      "F": 80
+    }
+  ]
+}
